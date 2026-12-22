@@ -1,0 +1,112 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: #f5f4f0;
+    color: #111113;
+    font-family: 'DM Sans', system-ui, sans-serif;
+    overflow-x: hidden;
+  }
+
+  body {
+    overflow-x: hidden;
+    background-color: #f5f4f0;
+    color: #111113;
+    padding-bottom: 0;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+    text-transform: uppercase;
+  }
+
+  *:focus-visible {
+    outline: 2px solid #e05a2b;
+    outline-offset: 3px;
+  }
+}
+
+@layer utilities {
+  .mono-label {
+    font-family: 'JetBrains Mono', ui-monospace, monospace;
+    font-size: 0.72rem;
+    line-height: 1.25;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+  }
+
+  .editorial-grid-bg {
+    background-image: linear-gradient(
+        to right,
+        rgba(17, 17, 19, 0.045) 1px,
+        transparent 1px
+      ),
+      linear-gradient(to bottom, rgba(17, 17, 19, 0.045) 1px, transparent 1px);
+    background-size: 64px 64px;
+  }
+
+  .editorial-grid-dark {
+    background-image: linear-gradient(
+        to right,
+        rgba(245, 244, 240, 0.04) 1px,
+        transparent 1px
+      ),
+      linear-gradient(to bottom, rgba(245, 244, 240, 0.04) 1px, transparent 1px);
+    background-size: 64px 64px;
+  }
+}
+
+/* Custom minimal scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0a0a0b;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #3f3f46;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #e05a2b;
+}
+
+/* Respect reduced motion preferences */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+/* Smooth Ken Burns keyframes for Hero background */
+@keyframes kenBurnsSlow {
+  0% {
+    transform: scale(1) translate3d(0, 0, 0);
+  }
+  100% {
+    transform: scale(1.08) translate3d(-0.6%, -0.5%, 0);
+  }
+}
+
+.hero-ken-burns {
+  animation: kenBurnsSlow 11s ease-out forwards;
+  will-change: transform;
+}
+
+/* Ensure map iframe blends gracefully */
+.map-editorial-filter {
+  filter: grayscale(85%) contrast(1.05) brightness(0.92);
+  transition: filter 0.5s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.map-editorial-filter:hover {
+  filter: grayscale(15%) contrast(1.02) brightness(1);
+}
