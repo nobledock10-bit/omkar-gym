@@ -114,7 +114,7 @@ export default function TrialForm({
               })}
               target="_blank"
               rel="noreferrer"
-              className="inline-flex flex-1 items-center justify-center gap-2 bg-obsidian px-5 py-3.5 font-display text-xs font-bold uppercase tracking-[0.12em] text-stoneCanvas transition-colors hover:bg-ember hover:text-obsidian"
+              className="inline-flex flex-1 items-center justify-center gap-2 bg-obsidian px-5 py-3.5 font-display text-xs font-bold uppercase tracking-[0.12em] text-stoneCanvas transition-colors hover:bg-ember hover:text-white"
             >
               <MessageCircle className="h-4 w-4" />
               <span>Confirm on WhatsApp</span>
@@ -238,7 +238,7 @@ export default function TrialForm({
           {error && (
             <p
               role="alert"
-              className="border-l-2 border-ember bg-ember/10 px-3 py-2 text-xs font-medium text-[#9F320D]"
+              className="border-l-2 border-ember bg-ember/10 px-3 py-2 text-xs font-medium text-[#B91C1C]"
             >
               {error}
             </p>
@@ -247,7 +247,7 @@ export default function TrialForm({
           <div className="flex flex-col gap-3 pt-1 sm:flex-row">
             <button
               type="submit"
-              className="inline-flex flex-1 items-center justify-center gap-2 bg-ember px-6 py-3.5 font-display text-xs font-bold uppercase tracking-[0.12em] text-obsidian transition-colors duration-200 hover:bg-emberHover hover:text-white"
+              className="inline-flex flex-1 items-center justify-center gap-2 bg-ember px-6 py-3.5 font-display text-xs font-bold uppercase tracking-[0.12em] text-white transition-colors duration-200 hover:bg-emberHover hover:text-white"
             >
               <Send className="h-3.5 w-3.5" />
               <span>Submit Request</span>

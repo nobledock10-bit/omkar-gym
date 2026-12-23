@@ -39,7 +39,7 @@ export default function TrainersPage() {
 
                   <div className="flex flex-1 flex-col justify-between p-6 sm:p-7">
                     <div>
-                      <p className="mono-label text-[#B84218]">{trainer.role}</p>
+                      <p className="mono-label text-[#B91C1C]">{trainer.role}</p>
                       <h2 className="mt-2 font-display text-2xl font-extrabold uppercase tracking-tight text-ink">
                         {trainer.name}
                       </h2>
@@ -82,7 +82,7 @@ export default function TrainersPage() {
                           contextNote: `1-on-1 Session with ${trainer.name}`,
                         })
                       }
-                      className="mt-7 inline-flex w-full items-center justify-center gap-2 bg-obsidian px-5 py-3.5 font-display text-xs font-bold uppercase tracking-[0.12em] text-stoneCanvas transition-colors duration-200 hover:bg-ember hover:text-obsidian"
+                      className="mt-7 inline-flex w-full items-center justify-center gap-2 bg-obsidian px-5 py-3.5 font-display text-xs font-bold uppercase tracking-[0.12em] text-stoneCanvas transition-colors duration-200 hover:bg-ember hover:text-white"
                     >
                       <span>Book 1-on-1 Session</span>
                       <ArrowUpRight className="h-4 w-4" />
@@ -98,7 +98,7 @@ export default function TrainersPage() {
       {/* Coaching Standard Note */}
       <section className="border-t border-hairline bg-white py-20">
         <div className="mx-auto max-w-4xl px-5 text-center sm:px-8">
-          <p className="mono-label text-[#B84218]">PRIVATE COACHING PHILOSOPHY</p>
+          <p className="mono-label text-[#B91C1C]">PRIVATE COACHING PHILOSOPHY</p>
           <h2 className="mt-3 font-display text-2xl font-extrabold uppercase tracking-tight text-ink sm:text-3xl">
             Every New Member Starts With A Movement Screen.
           </h2>
@@ -112,7 +112,7 @@ export default function TrainersPage() {
             onClick={() =>
               openTrialModal({ contextNote: 'Complimentary Coach Consultation' })
             }
-            className="mt-8 inline-flex items-center gap-2 bg-ember px-7 py-4 font-display text-xs font-bold uppercase tracking-[0.14em] text-obsidian transition-colors hover:bg-emberHover hover:text-white"
+            className="mt-8 inline-flex items-center gap-2 bg-ember px-7 py-4 font-display text-xs font-bold uppercase tracking-[0.14em] text-white transition-colors hover:bg-emberHover hover:text-white"
           >
             <span>Book Free Assessment</span>
             <ArrowUpRight className="h-4 w-4" />

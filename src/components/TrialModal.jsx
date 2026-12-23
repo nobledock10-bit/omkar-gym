@@ -47,7 +47,7 @@ export default function TrialModal() {
           >
             <div className="flex items-start justify-between gap-4 border-b border-hairline pb-5">
               <div>
-                <p className="mono-label flex items-center gap-2 text-[#B84218]">
+                <p className="mono-label flex items-center gap-2 text-[#B91C1C]">
                   <span className="h-1.5 w-1.5 rounded-full bg-ember" />
                   <span>{GYM_INFO.brandName} · FREE PASS</span>
                 </p>

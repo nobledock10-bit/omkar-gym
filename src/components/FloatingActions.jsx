@@ -27,7 +27,7 @@ export default function FloatingActions() {
           target="_blank"
           rel="noreferrer"
           aria-label="Chat with Omkar Gym on WhatsApp"
-          className="group inline-flex h-11 items-center gap-2 rounded-full border border-white/15 bg-obsidian px-4 text-stoneCanvas shadow-xl transition-all duration-300 hover:bg-ember hover:text-obsidian"
+          className="group inline-flex h-11 items-center gap-2 rounded-full border border-white/15 bg-obsidian px-4 text-stoneCanvas shadow-xl transition-all duration-300 hover:bg-ember hover:text-white"
         >
           <span className="relative flex h-2 w-2">
             <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-ember opacity-75 group-hover:bg-obsidian" />
@@ -77,7 +77,7 @@ export default function FloatingActions() {
         <button
           type="button"
           onClick={() => openTrialModal({ contextNote: 'Mobile Bottom Bar' })}
-          className="flex flex-col items-center justify-center gap-1 bg-ember py-3 font-mono text-[10px] font-medium uppercase tracking-[0.08em] text-obsidian active:bg-emberHover active:text-white"
+          className="flex flex-col items-center justify-center gap-1 bg-ember py-3 font-mono text-[10px] font-medium uppercase tracking-[0.08em] text-white active:bg-emberHover active:text-white"
         >
           <CalendarCheck className="h-4 w-4" />
           <span>Free Trial</span>

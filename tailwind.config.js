@@ -11,8 +11,9 @@ export default {
         ink: '#111113',
         inkMuted: '#52525B',
         paperMuted: '#A1A1AA',
-        ember: '#E05A2B',
-        emberHover: '#C4481D',
+        ember: '#DC2626',
+        emberHover: '#B91C1C',
+        emberGlow: '#EF4444',
         hairline: '#E4E4E7',
       },
       fontFamily: {

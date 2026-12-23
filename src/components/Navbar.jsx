@@ -117,7 +117,7 @@ export default function Navbar() {
             <button
               type="button"
               onClick={() => openTrialModal({ contextNote: 'Navbar CTA' })}
-              className="inline-flex items-center gap-2 bg-ember px-5 py-2.5 font-display text-[11px] font-bold uppercase tracking-[0.12em] text-obsidian transition-colors duration-200 hover:bg-emberHover hover:text-white"
+              className="inline-flex items-center gap-2 bg-ember px-5 py-2.5 font-display text-[11px] font-bold uppercase tracking-[0.12em] text-white transition-colors duration-200 hover:bg-emberHover hover:text-white"
             >
               <span>Book Free Trial</span>
               <ArrowUpRight className="h-3.5 w-3.5" strokeWidth={2.25} />
@@ -129,7 +129,7 @@ export default function Navbar() {
             <button
               type="button"
               onClick={() => openTrialModal({ contextNote: 'Mobile Header CTA' })}
-              className="hidden bg-ember px-3.5 py-2 font-display text-[10px] font-bold uppercase tracking-[0.12em] text-obsidian sm:inline-flex"
+              className="hidden bg-ember px-3.5 py-2 font-display text-[10px] font-bold uppercase tracking-[0.12em] text-white sm:inline-flex"
             >
               Free Trial
             </button>
@@ -226,7 +226,7 @@ export default function Navbar() {
                     setMobileOpen(false);
                     openTrialModal({ contextNote: 'Mobile Drawer CTA' });
                   }}
-                  className="flex w-full items-center justify-center gap-2 bg-ember px-5 py-3.5 font-display text-xs font-bold uppercase tracking-[0.14em] text-obsidian transition-colors hover:bg-emberHover hover:text-white"
+                  className="flex w-full items-center justify-center gap-2 bg-ember px-5 py-3.5 font-display text-xs font-bold uppercase tracking-[0.14em] text-white transition-colors hover:bg-emberHover hover:text-white"
                 >
                   <span>Book Free Trial</span>
                   <ArrowUpRight className="h-4 w-4" />

@@ -56,7 +56,7 @@ export default function ProgramsPage() {
                   }`}
                 >
                   <div className="flex flex-wrap items-center gap-4 font-mono text-[11px] uppercase tracking-[0.12em] text-inkMuted">
-                    <span className="inline-flex items-center gap-1.5 text-[#B84218]">
+                    <span className="inline-flex items-center gap-1.5 text-[#B91C1C]">
                       <Clock className="h-3.5 w-3.5" />
                       {program.duration}
                     </span>
@@ -113,7 +113,7 @@ export default function ProgramsPage() {
                           contextNote: `Program: ${program.title}`,
                         })
                       }
-                      className="inline-flex items-center gap-2 bg-obsidian px-6 py-3.5 font-display text-xs font-bold uppercase tracking-[0.12em] text-stoneCanvas transition-colors duration-200 hover:bg-ember hover:text-obsidian"
+                      className="inline-flex items-center gap-2 bg-obsidian px-6 py-3.5 font-display text-xs font-bold uppercase tracking-[0.12em] text-stoneCanvas transition-colors duration-200 hover:bg-ember hover:text-white"
                     >
                       <span>Book Free Trial</span>
                       <ArrowUpRight className="h-4 w-4" />
@@ -130,7 +130,7 @@ export default function ProgramsPage() {
       <section className="border-t border-hairline bg-white py-20">
         <div className="mx-auto flex max-w-7xl flex-col items-start justify-between gap-8 px-5 sm:px-8 lg:flex-row lg:items-center lg:px-10">
           <div className="max-w-xl">
-            <p className="mono-label text-[#B84218]">NOT SURE WHERE TO START?</p>
+            <p className="mono-label text-[#B91C1C]">NOT SURE WHERE TO START?</p>
             <h2 className="mt-3 font-display text-2xl font-extrabold uppercase tracking-tight text-ink sm:text-3xl">
               Let A Coach Map Your First 8 Weeks.
             </h2>
@@ -144,7 +144,7 @@ export default function ProgramsPage() {
             onClick={() =>
               openTrialModal({ contextNote: 'Programs Consultation Trial' })
             }
-            className="inline-flex shrink-0 items-center gap-2 bg-ember px-7 py-4 font-display text-xs font-bold uppercase tracking-[0.14em] text-obsidian transition-colors hover:bg-emberHover hover:text-white"
+            className="inline-flex shrink-0 items-center gap-2 bg-ember px-7 py-4 font-display text-xs font-bold uppercase tracking-[0.14em] text-white transition-colors hover:bg-emberHover hover:text-white"
           >
             <span>Claim Free Trial</span>
             <ArrowUpRight className="h-4 w-4" />

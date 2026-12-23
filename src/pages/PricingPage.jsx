@@ -51,7 +51,7 @@ export default function PricingPage() {
                           <span
                             className={`px-2.5 py-1 font-mono text-[10px] font-medium uppercase tracking-[0.12em] ${
                               featured
-                                ? 'bg-ember text-obsidian'
+                                ? 'bg-ember text-white'
                                 : 'border border-hairline bg-stoneCanvas text-ink'
                             }`}
                           >
@@ -91,7 +91,7 @@ export default function PricingPage() {
                         </div>
                         <p
                           className={`mt-2 font-mono text-[10px] uppercase tracking-[0.1em] ${
-                            featured ? 'text-ember' : 'text-[#B84218]'
+                            featured ? 'text-emberGlow' : 'text-[#B91C1C]'
                           }`}
                         >
                           {plan.effectiveRate}
@@ -123,8 +123,8 @@ export default function PricingPage() {
                       }
                       className={`mt-9 inline-flex w-full items-center justify-center gap-2 px-6 py-4 font-display text-xs font-bold uppercase tracking-[0.14em] transition-colors duration-200 ${
                         featured
-                          ? 'bg-ember text-obsidian hover:bg-emberHover hover:text-white'
-                          : 'bg-obsidian text-stoneCanvas hover:bg-ember hover:text-obsidian'
+                          ? 'bg-ember text-white hover:bg-emberHover hover:text-white'
+                          : 'bg-obsidian text-stoneCanvas hover:bg-ember hover:text-white'
                       }`}
                     >
                       <span>{plan.ctaLabel}</span>
@@ -148,7 +148,7 @@ export default function PricingPage() {
       <section className="border-t border-hairline bg-white py-20 md:py-24">
         <div className="mx-auto max-w-4xl px-5 sm:px-8">
           <RevealBlock className="mb-10">
-            <p className="mono-label flex items-center gap-2 text-[#B84218]">
+            <p className="mono-label flex items-center gap-2 text-[#B91C1C]">
               <span className="h-1.5 w-1.5 rounded-full bg-ember" />
               <span>MEMBERSHIP FAQ</span>
             </p>

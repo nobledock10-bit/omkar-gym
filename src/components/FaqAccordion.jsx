@@ -45,7 +45,7 @@ export default function FaqAccordion({ items, dark = false }) {
                   className={`font-display text-sm font-bold uppercase tracking-wide sm:text-base ${
                     dark
                       ? 'text-stoneCanvas group-hover:text-ember'
-                      : 'text-ink group-hover:text-[#B84218]'
+                      : 'text-ink group-hover:text-[#B91C1C]'
                   } transition-colors`}
                 >
                   {item.question}
@@ -55,7 +55,7 @@ export default function FaqAccordion({ items, dark = false }) {
               <span
                 className={`flex h-8 w-8 shrink-0 items-center justify-center border transition-colors ${
                   isOpen
-                    ? 'border-ember bg-ember text-obsidian'
+                    ? 'border-ember bg-ember text-white'
                     : dark
                     ? 'border-obsidianBorder text-stoneCanvas group-hover:border-ember'
                     : 'border-hairline text-ink group-hover:border-ink'

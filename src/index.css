@@ -27,7 +27,7 @@
   }
 
   *:focus-visible {
-    outline: 2px solid #e05a2b;
+    outline: 2px solid #ef4444;
     outline-offset: 3px;
   }
 }
@@ -76,7 +76,7 @@
 }
 
 ::-webkit-scrollbar-thumb:hover {
-  background: #e05a2b;
+  background: #dc2626;
 }
 
 /* Respect reduced motion preferences */

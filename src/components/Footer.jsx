@@ -38,7 +38,7 @@ export default function Footer() {
             <button
               type="button"
               onClick={() => openTrialModal({ contextNote: 'Footer CTA' })}
-              className="inline-flex items-center gap-2 bg-ember px-6 py-3.5 font-display text-xs font-bold uppercase tracking-[0.12em] text-obsidian transition-colors duration-200 hover:bg-emberHover hover:text-white"
+              className="inline-flex items-center gap-2 bg-ember px-6 py-3.5 font-display text-xs font-bold uppercase tracking-[0.12em] text-white transition-colors duration-200 hover:bg-emberHover hover:text-white"
             >
               <span>Book Free Trial</span>
               <ArrowUpRight className="h-4 w-4" />

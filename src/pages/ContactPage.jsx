@@ -87,7 +87,7 @@ export default function ContactPage() {
             {/* Left: Full Free Trial Form */}
             <RevealBlock className="lg:col-span-7">
               <div className="border border-hairline bg-white p-6 sm:p-10">
-                <p className="mono-label flex items-center gap-2 text-[#B84218]">
+                <p className="mono-label flex items-center gap-2 text-[#B91C1C]">
                   <span className="h-1.5 w-1.5 rounded-full bg-ember" />
                   <span>TRIAL RESERVATION FORM</span>
                 </p>
@@ -142,7 +142,7 @@ export default function ContactPage() {
                           <p className="font-mono text-[10px] uppercase tracking-[0.14em] text-inkMuted">
                             {card.label}
                           </p>
-                          <p className="mt-1 break-all font-display text-sm font-bold text-ink group-hover:text-[#B84218]">
+                          <p className="mt-1 break-all font-display text-sm font-bold text-ink group-hover:text-[#B91C1C]">
                             {card.value}
                           </p>
                           <p className="mt-0.5 text-xs text-inkMuted">
@@ -177,7 +177,7 @@ export default function ContactPage() {
               href={GYM_INFO.liveMapUrl}
               target="_blank"
               rel="noreferrer"
-              className="inline-flex shrink-0 items-center gap-2 bg-ember px-6 py-3.5 font-display text-xs font-bold uppercase tracking-[0.12em] text-obsidian transition-colors hover:bg-emberHover hover:text-white"
+              className="inline-flex shrink-0 items-center gap-2 bg-ember px-6 py-3.5 font-display text-xs font-bold uppercase tracking-[0.12em] text-white transition-colors hover:bg-emberHover hover:text-white"
             >
               <MapPin className="h-4 w-4" />
               <span>Open Live Map</span>

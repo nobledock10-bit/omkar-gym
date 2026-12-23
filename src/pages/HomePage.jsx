@@ -123,7 +123,7 @@ export default function HomePage() {
             <button
               type="button"
               onClick={() => openTrialModal({ contextNote: 'Hero Free Trial' })}
-              className="inline-flex w-full items-center justify-center gap-2 bg-ember px-7 py-4 font-display text-xs font-bold uppercase tracking-[0.14em] text-obsidian transition-colors duration-200 hover:bg-emberHover hover:text-white sm:w-auto"
+              className="inline-flex w-full items-center justify-center gap-2 bg-ember px-7 py-4 font-display text-xs font-bold uppercase tracking-[0.14em] text-white transition-colors duration-200 hover:bg-emberHover hover:text-white sm:w-auto"
             >
               <span>Book Free Trial</span>
               <ArrowUpRight className="h-4 w-4" strokeWidth={2.25} />
@@ -169,7 +169,7 @@ export default function HomePage() {
                 }`}
               >
                 <div className="flex items-baseline justify-between gap-4">
-                  <span className="font-mono text-[10px] uppercase tracking-[0.14em] text-[#B84218]">
+                  <span className="font-mono text-[10px] uppercase tracking-[0.14em] text-[#B91C1C]">
                     {metric.index}
                   </span>
                   <span className="h-1 w-1 rounded-full bg-ember" />
@@ -201,7 +201,7 @@ export default function HomePage() {
             </RevealBlock>
 
             <RevealBlock delay={0.1} className="lg:col-span-5">
-              <p className="mono-label flex items-center gap-2 text-[#B84218]">
+              <p className="mono-label flex items-center gap-2 text-[#B91C1C]">
                 <span className="h-1.5 w-1.5 rounded-full bg-ember" />
                 <span>01 // THE OMKAR STANDARD</span>
               </p>
@@ -249,7 +249,7 @@ export default function HomePage() {
               <div className="mt-9 flex flex-wrap gap-3">
                 <Link
                   to="/facility"
-                  className="inline-flex items-center gap-2 bg-obsidian px-6 py-3.5 font-display text-xs font-bold uppercase tracking-[0.12em] text-stoneCanvas transition-colors duration-200 hover:bg-ember hover:text-obsidian"
+                  className="inline-flex items-center gap-2 bg-obsidian px-6 py-3.5 font-display text-xs font-bold uppercase tracking-[0.12em] text-stoneCanvas transition-colors duration-200 hover:bg-ember hover:text-white"
                 >
                   <span>Tour The Space</span>
                   <ArrowUpRight className="h-4 w-4" />
@@ -335,7 +335,7 @@ export default function HomePage() {
         <div className="mx-auto max-w-7xl px-5 sm:px-8 lg:px-10">
           <div className="flex flex-col justify-between gap-6 pb-12 md:flex-row md:items-end">
             <RevealBlock>
-              <p className="mono-label flex items-center gap-2 text-[#B84218]">
+              <p className="mono-label flex items-center gap-2 text-[#B91C1C]">
                 <span className="h-1.5 w-1.5 rounded-full bg-ember" />
                 <span>03 // MEMBER VOICES</span>
               </p>
@@ -389,7 +389,7 @@ export default function HomePage() {
           <div className="grid grid-cols-1 gap-12 lg:grid-cols-12 lg:gap-16">
             <div className="lg:col-span-5">
               <div className="lg:sticky lg:top-28">
-                <p className="mono-label flex items-center gap-2 text-[#B84218]">
+                <p className="mono-label flex items-center gap-2 text-[#B91C1C]">
                   <span className="h-1.5 w-1.5 rounded-full bg-ember" />
                   <span>04 // QUESTIONS</span>
                 </p>
@@ -409,7 +409,7 @@ export default function HomePage() {
                     href={GYM_INFO.whatsappLink}
                     target="_blank"
                     rel="noreferrer"
-                    className="inline-flex items-center gap-2 bg-obsidian px-5 py-3 font-display text-xs font-bold uppercase tracking-[0.12em] text-stoneCanvas transition-colors hover:bg-ember hover:text-obsidian"
+                    className="inline-flex items-center gap-2 bg-obsidian px-5 py-3 font-display text-xs font-bold uppercase tracking-[0.12em] text-stoneCanvas transition-colors hover:bg-ember hover:text-white"
                   >
                     <MessageCircle className="h-4 w-4" />
                     <span>Chat on WhatsApp</span>
@@ -492,7 +492,7 @@ export default function HomePage() {
                 <button
                   type="button"
                   onClick={() => openTrialModal({ contextNote: 'Location Banner' })}
-                  className="inline-flex items-center gap-2 bg-ember px-6 py-3.5 font-display text-xs font-bold uppercase tracking-[0.12em] text-obsidian transition-colors hover:bg-emberHover hover:text-white"
+                  className="inline-flex items-center gap-2 bg-ember px-6 py-3.5 font-display text-xs font-bold uppercase tracking-[0.12em] text-white transition-colors hover:bg-emberHover hover:text-white"
                 >
                   <span>Book Free Trial</span>
                   <ArrowUpRight className="h-4 w-4" />

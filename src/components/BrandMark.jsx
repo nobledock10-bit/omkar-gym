@@ -28,7 +28,7 @@ export default function BrandMark({ light = false, showSub = false }) {
           stroke={light ? '#F5F4F0' : '#111113'}
           strokeWidth="5"
         />
-        <rect x="44" y="13" width="7" height="7" fill="#E05A2B" />
+        <rect x="44" y="13" width="7" height="7" fill="#DC2626" />
       </svg>
       <span className="flex flex-col leading-none">
         <span

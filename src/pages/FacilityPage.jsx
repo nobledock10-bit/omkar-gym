@@ -70,7 +70,7 @@ export default function FacilityPage() {
         <div className="mx-auto max-w-7xl px-5 sm:px-8 lg:px-10">
           <div className="mb-10 flex flex-wrap items-end justify-between gap-4 border-b border-hairline pb-6">
             <div>
-              <p className="mono-label text-[#B84218]">STUDIO GALLERY</p>
+              <p className="mono-label text-[#B91C1C]">STUDIO GALLERY</p>
               <h2 className="mt-2 font-display text-2xl font-extrabold uppercase tracking-tight text-ink sm:text-3xl">
                 Six Purpose-Built Zones
               </h2>
@@ -107,7 +107,7 @@ export default function FacilityPage() {
 
                   <div className="flex flex-col gap-1.5 border-t border-hairline p-5">
                     <div className="flex items-center justify-between gap-3">
-                      <h3 className="font-display text-base font-extrabold uppercase tracking-tight text-ink group-hover:text-[#B84218] sm:text-lg">
+                      <h3 className="font-display text-base font-extrabold uppercase tracking-tight text-ink group-hover:text-[#B91C1C] sm:text-lg">
                         {item.title}
                       </h3>
                       <span className="font-mono text-[10px] uppercase tracking-[0.12em] text-inkMuted">
@@ -143,7 +143,7 @@ export default function FacilityPage() {
               <button
                 type="button"
                 onClick={() => openTrialModal({ contextNote: 'Facility Tour Request' })}
-                className="inline-flex items-center gap-2 bg-ember px-6 py-3.5 font-display text-xs font-bold uppercase tracking-[0.12em] text-obsidian transition-colors hover:bg-emberHover hover:text-white"
+                className="inline-flex items-center gap-2 bg-ember px-6 py-3.5 font-display text-xs font-bold uppercase tracking-[0.12em] text-white transition-colors hover:bg-emberHover hover:text-white"
               >
                 <span>Walk The Floor Free</span>
                 <ArrowUpRight className="h-4 w-4" />
@@ -213,7 +213,7 @@ export default function FacilityPage() {
                 type="button"
                 onClick={showPrev}
                 aria-label="Previous photo"
-                className="absolute left-2 z-10 flex h-11 w-11 items-center justify-center border border-white/20 bg-obsidian/80 text-stoneCanvas backdrop-blur-sm transition-colors hover:border-ember hover:bg-ember hover:text-obsidian sm:left-4"
+                className="absolute left-2 z-10 flex h-11 w-11 items-center justify-center border border-white/20 bg-obsidian/80 text-stoneCanvas backdrop-blur-sm transition-colors hover:border-ember hover:bg-ember hover:text-white sm:left-4"
               >
                 <ChevronLeft className="h-5 w-5" />
               </button>
@@ -233,7 +233,7 @@ export default function FacilityPage() {
                 type="button"
                 onClick={showNext}
                 aria-label="Next photo"
-                className="absolute right-2 z-10 flex h-11 w-11 items-center justify-center border border-white/20 bg-obsidian/80 text-stoneCanvas backdrop-blur-sm transition-colors hover:border-ember hover:bg-ember hover:text-obsidian sm:right-4"
+                className="absolute right-2 z-10 flex h-11 w-11 items-center justify-center border border-white/20 bg-obsidian/80 text-stoneCanvas backdrop-blur-sm transition-colors hover:border-ember hover:bg-ember hover:text-white sm:right-4"
               >
                 <ChevronRight className="h-5 w-5" />
               </button>
