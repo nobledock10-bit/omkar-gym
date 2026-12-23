@@ -101,7 +101,12 @@ export default function HomePage() {
           >
             DISCIPLINE BUILT
             <br />
-            IN <span className="text-ember">IRON.</span>
+            <span className="whitespace-nowrap">
+              IN{' '}
+              <span className="inline-block font-script text-[1.12em] font-normal normal-case leading-[1.15] tracking-normal text-ember px-1 pb-1 pr-2">
+                Iron.
+              </span>
+            </span>
           </motion.h1>
 
           <motion.p
