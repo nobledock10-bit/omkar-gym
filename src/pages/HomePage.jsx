@@ -192,12 +192,11 @@ export default function HomePage() {
           <div className="grid grid-cols-1 items-center gap-12 lg:grid-cols-12 lg:gap-16">
             <RevealBlock className="group lg:col-span-7">
               <ArchitecturalFrame
-                src="/images/facility-new.jpg"
-                alt="Active training session inside Omkar Gym showing athletes lifting dumbbells, barbell racks, warm oak paneling, and raw concrete ceilings"
+                src="/images/about-floor.jpg"
+                alt="Architectural wide interior shot of Omkar Gym showing matte black iron zone, warm oak wall paneling, and raw concrete ceiling"
                 aspectClass="aspect-[4/3]"
                 badge="01 // SHIVDHAM COMPLEX"
                 showArrow={false}
-                className="rounded-lg"
               />
             </RevealBlock>
 
