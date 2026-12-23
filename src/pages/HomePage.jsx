@@ -1,6 +1,6 @@
-import { useEffect, useState } from 'react';
+import { useEffect, useRef } from 'react';
 import { Link } from 'react-router-dom';
-import { AnimatePresence, motion } from 'framer-motion';
+import { motion } from 'framer-motion';
 import {
   ArrowRight,
   ArrowUpRight,
@@ -13,7 +13,6 @@ import {
 import {
   EXPERIENCE_BENTO,
   GYM_INFO,
-  HERO_SLIDES,
   HOME_FAQS,
   METRICS_STRIP,
   TESTIMONIALS,
@@ -30,41 +29,55 @@ import {
 } from '../components/MotionPrimitives';
 
 export default function HomePage() {
-  const [activeSlide, setActiveSlide] = useState(0);
+  const videoRef = useRef(null);
   const { openTrialModal } = useTrialModal();
 
   useEffect(() => {
-    const timer = setInterval(() => {
-      setActiveSlide((prev) => (prev + 1) % HERO_SLIDES.length);
-    }, 6500);
-    return () => clearInterval(timer);
+    const video = videoRef.current;
+    if (!video || typeof window === 'undefined' || !window.matchMedia) return;
+
+    const mq = window.matchMedia('(prefers-reduced-motion: reduce)');
+    const applyMotionPreference = () => {
+      if (mq.matches) {
+        video.pause();
+      } else {
+        video.play().catch(() => {});
+      }
+    };
+
+    applyMotionPreference();
+    mq.addEventListener?.('change', applyMotionPreference);
+    return () => mq.removeEventListener?.('change', applyMotionPreference);
   }, []);
 
   return (
     <PageTransition>
-      {/* 1. FULL-VIEWPORT ANIMATED HERO */}
-      <section className="relative flex min-h-[92vh] items-center justify-center overflow-hidden bg-obsidian text-stoneCanvas">
-        {/* Auto-crossfading Ken Burns backgrounds */}
-        <AnimatePresence mode="sync">
-          <motion.div
-            key={HERO_SLIDES[activeSlide].id}
-            initial={{ opacity: 0 }}
-            animate={{ opacity: 1 }}
-            exit={{ opacity: 0 }}
-            transition={{ duration: 1.25, ease: 'easeInOut' }}
-            className="absolute inset-0"
-          >
-            <img
-              src={HERO_SLIDES[activeSlide].image}
-              alt={HERO_SLIDES[activeSlide].alt}
-              className="hero-ken-burns h-full w-full object-cover"
-            />
-          </motion.div>
-        </AnimatePresence>
+      {/* 1. FULL-VIEWPORT VIDEO HERO */}
+      <section className="relative flex min-h-[92vh] items-center justify-center overflow-hidden bg-[#0a0a0a] text-stoneCanvas">
+        {/* Full-bleed background video with dark charcoal fallback */}
+        <div className="absolute inset-0 bg-[#0a0a0a]">
+          <video
+            ref={videoRef}
+            src="/hero-video-1.mp4"
+            autoPlay
+            muted
+            loop
+            playsInline
+            preload="auto"
+            aria-hidden="true"
+            className="h-full w-full object-cover"
+          />
+        </div>
 
-        {/* Dark Scrim + Subtle Architectural Vignette */}
-        <div className="pointer-events-none absolute inset-0 bg-black/55" />
-        <div className="pointer-events-none absolute inset-0 bg-gradient-to-b from-black/50 via-transparent to-obsidian/90" />
+        {/* Subtle dark gradient overlays (darker in center & bottom behind text) */}
+        <div
+          aria-hidden="true"
+          className="pointer-events-none absolute inset-0 bg-gradient-to-b from-black/45 via-black/60 to-[#0a0a0a]/90"
+        />
+        <div
+          aria-hidden="true"
+          className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_at_center,rgba(0,0,0,0.48)_0%,rgba(0,0,0,0.18)_62%,rgba(0,0,0,0.45)_100%)]"
+        />
 
         {/* Centered Editorial Content */}
         <div className="relative z-10 mx-auto max-w-5xl px-5 pb-20 pt-28 text-center sm:px-8">
@@ -126,33 +139,14 @@ export default function HomePage() {
           </motion.div>
         </div>
 
-        {/* Minimal Slide Controls at Bottom */}
-        <div className="absolute inset-x-0 bottom-6 z-10 mx-auto flex max-w-7xl items-center justify-between px-5 sm:px-8 lg:px-10">
+        {/* Minimal Bottom Label */}
+        <div className="absolute inset-x-0 bottom-6 z-10 mx-auto flex max-w-7xl items-center justify-start px-5 sm:px-8 lg:px-10">
           <div className="hidden items-center gap-3 font-mono text-[10px] uppercase tracking-[0.16em] text-stoneCanvas/75 sm:flex">
-            <span>{HERO_SLIDES[activeSlide].indexLabel}</span>
+            <span>EST. STRENGTH</span>
             <span aria-hidden="true" className="text-white/30">
               ·
             </span>
-            <span>EST. STRENGTH</span>
-          </div>
-          <div className="mx-auto flex items-center gap-2 sm:mx-0 md:mr-48">
-            {HERO_SLIDES.map((slide, idx) => (
-              <button
-                key={slide.id}
-                type="button"
-                aria-label={`View slide ${idx + 1}: ${slide.indexLabel}`}
-                onClick={() => setActiveSlide(idx)}
-                className="group py-2"
-              >
-                <span
-                  className={`block h-[2px] transition-all duration-500 ${
-                    idx === activeSlide
-                      ? 'w-10 bg-ember'
-                      : 'w-5 bg-white/35 group-hover:bg-white/70'
-                  }`}
-                />
-              </button>
-            ))}
+            <span>MALAD EAST, MUMBAI</span>
           </div>
         </div>
       </section>
